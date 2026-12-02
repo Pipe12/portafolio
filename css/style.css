@@ -142,21 +142,17 @@ body {
 }
 
 #skills {
-  /* border: 1px solid red; */
-  /* display: grid; */
-  /* justify-content: center; */
-  padding: 3em 1em;
-}
-
-.skill__warper {
-  /* border: 1px solid blue; */
   max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
+  padding: 0 1em 3em 1em;
+}
+
+.skills__title {
+  margin-top: 0;
 }
 
 .skill__list {
-  /* border: 1px solid tomato; */
   list-style: none;
   padding: 0;
   margin: 0;
