@@ -77,7 +77,8 @@ body {
   border-radius: 2px;
 }
 
-.main-nav .main-nav__list .main-nav__link:hover {
+.main-nav .main-nav__list .main-nav__link:hover,
+.main-nav .main-nav__list .main-nav__link--active {
   background-color: #63bc50;
   color: #191919;
 }
