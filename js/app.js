@@ -48,6 +48,15 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   });
 });
 
+// popovertarget solo funciona en botones: los enlaces cierran el menú desde aquí
+const menu = document.getElementById("main-menu");
+const closeMenu = () => {
+  if (menu.matches(":popover-open")) menu.hidePopover();
+};
+links.forEach((link) => link.addEventListener("click", closeMenu));
+// evita que quede abierto al pasar a escritorio
+window.matchMedia("(min-width: 891px)").addEventListener("change", closeMenu);
+
 window.addEventListener("scroll", updateActiveLink, { passive: true });
 window.addEventListener("resize", updateActiveLink);
 updateActiveLink();

@@ -21,8 +21,13 @@
           <p class="header__ocupation">Software Engineer</p>
         </a>
 
-        <input type="checkbox" id="btn-ham" /><label for="btn-ham"></label>
-        <nav class="main-nav" aria-label="Main">
+        <button
+          type="button"
+          class="ham"
+          popovertarget="main-menu"
+          aria-label="Abrir menú"
+        ></button>
+        <nav id="main-menu" class="main-nav" popover aria-label="Main">
           <ul class="main-nav__list">
             <li class="main-nav__item">
               <a href="#skills" class="main-nav__link">Skills</a>
@@ -47,24 +52,24 @@
       <div class="skill__warper">
         <h2 class="skills__title"><strong>Skills</strong></h2>
         <ul class="skill__list">
-          <li class="skill__item">React, Next.js</li>
-          <li class="skill__item">TypeScript, JavaScript</li>
-          <li class="skill__item">HTML5, CSS, Sass</li>
-          <li class="skill__item">Tailwind CSS, Styled Components</li>
-          <li class="skill__item">BEM (convención de nombres CSS)</li>
-          <li class="skill__item">PWA, Micro-frontends</li>
-          <li class="skill__item">Redux, Zustand</li>
-          <li class="skill__item">React Query</li>
-          <li class="skill__item">GraphQL</li>
-          <li class="skill__item">React Hook Form, Formik</li>
-          <li class="skill__item">Jest, Enzyme</li>
-          <li class="skill__item">Cypress (E2E)</li>
-          <li class="skill__item">Unit testing</li>
-          <li class="skill__item">Accesibilidad (A11Y)</li>
-          <li class="skill__item">Atomic Design</li>
-          <li class="skill__item">Storybook</li>
-          <li class="skill__item">Internacionalización (i18n)</li>
-          <li class="skill__item">Git</li>
+          <li class="skill__item"><strong>React, Next.js</strong></li>
+          <li class="skill__item"><strong>TypeScript, JavaScript</strong></li>
+          <li class="skill__item"><strong>HTML5, CSS, Sass</strong></li>
+          <li class="skill__item"><strong>Tailwind CSS, Styled Components</strong></li>
+          <li class="skill__item"><strong>BEM (CSS naming convention)</strong></li>
+          <li class="skill__item"><strong>PWA, Micro-frontends</strong></li>
+          <li class="skill__item"><strong>Redux, Zustand</strong></li>
+          <li class="skill__item"><strong>React Query</strong></li>
+          <li class="skill__item"><strong>GraphQL</strong></li>
+          <li class="skill__item"><strong>React Hook Form, Formik</strong></li>
+          <li class="skill__item"><strong>Jest, Enzyme</strong></li>
+          <li class="skill__item"><strong>Cypress (E2E)</strong></li>
+          <li class="skill__item"><strong>Unit testing</strong></li>
+          <li class="skill__item"><strong>Accessibility (A11Y)</strong></li>
+          <li class="skill__item"><strong>Atomic Design</strong></li>
+          <li class="skill__item"><strong>Storybook</strong></li>
+          <li class="skill__item"><strong>internationalization (i18n)</strong></li>
+          <li class="skill__item"><strong>Git</strong></li>
         </ul>
       </div>
     </section>
@@ -402,8 +407,8 @@
     <section id="quote">
       <div class="wrapper">
         <blockquote>
-          <p>"Learning is not a linear process."</p>
-          <footer>Guillermo Rouch</footer>
+          <p>"It is important to draw wisdom from many different places."</p>
+          <footer>Uncle Iroh - Avatar</footer>
         </blockquote>
       </div>
     </section>
