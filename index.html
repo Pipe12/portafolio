@@ -1,37 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
-    <meta charset="utf-8">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Andres Burbano</title>
 
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-
-     <script src="https://use.fontawesome.com/5d9886de41.js"></script>
-
-    <link rel="stylesheet" type="text/css" href="css/normalize.css">
-
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css"
+    />
+    <script src="https://use.fontawesome.com/5d9886de41.js"></script>
+    <link rel="stylesheet" type="text/css" href="css/normalize.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
   </head>
   <body>
     <header class="header">
       <div class="wrapper_nav">
         <a class="header__link" href="#">
           <h1 class="header__my_name">Andrés Burbano</h1>
-          <p class="header__ocupation">FrontEnd Developer</p>
+          <p class="header__ocupation">Software Engineer</p>
         </a>
-        <input type="checkbox" id="btn-ham"/><label for="btn-ham"></label>
-        
+
+        <input type="checkbox" id="btn-ham" /><label for="btn-ham"></label>
         <nav class="main-nav" aria-label="Main">
           <ul class="main-nav__list">
             <li class="main-nav__item">
               <a href="#skills" class="main-nav__link">Skills</a>
             </li>
             <li class="main-nav__item">
-              <a href="#experiencia" class="main-nav__link">Work and Education</a>
+              <a href="#portafolio" class="main-nav__link">Portfolio</a>
             </li>
             <li class="main-nav__item">
-              <a href="#portafolio" class="main-nav__link">Portfolio</a>
+              <a href="#experiencia" class="main-nav__link"
+                >Work and Education</a
+              >
             </li>
             <li class="main-nav__item">
               <a href="#contacto" class="main-nav__link">Contacto</a>
@@ -40,39 +42,30 @@
         </nav>
       </div>
     </header>
-    
-    <section id="skills" class="wrapper">
-      <div class="hardskills">
-        <h2 class="skills__title"><strong>Hard</strong> skills</h2>
-        <ul class="skills__list">
-          <li class="skills__item">React</li>
-          <li class="skills__item">JavaScript</li>
-          <li class="skills__item">HTML & CSS</li>
-          <li class="skills__item">SASS</li>
-          <li class="skills__item">Bootstrap</li>
-          <li class="skills__item">Ruby on Rails</li>
-          <li class="skills__item">Data analysis</li>
-          <li class="skills__item">Process improvement</li>
-          <li class="skills__item">Maintenance management</li>
-          <li class="skills__item">and...</li>
+
+    <section id="skills">
+      <div class="skill__warper">
+        <h2 class="skills__title"><strong>Skills</strong></h2>
+        <ul class="skill__list">
+          <li class="skill__item">React, Next.js</li>
+          <li class="skill__item">TypeScript, JavaScript</li>
+          <li class="skill__item">HTML5, CSS, Sass</li>
+          <li class="skill__item">Tailwind CSS, Styled Components</li>
+          <li class="skill__item">BEM (convención de nombres CSS)</li>
+          <li class="skill__item">PWA, Micro-frontends</li>
+          <li class="skill__item">Redux, Zustand</li>
+          <li class="skill__item">React Query</li>
+          <li class="skill__item">GraphQL</li>
+          <li class="skill__item">React Hook Form, Formik</li>
+          <li class="skill__item">Jest, Enzyme</li>
+          <li class="skill__item">Cypress (E2E)</li>
+          <li class="skill__item">Unit testing</li>
+          <li class="skill__item">Accesibilidad (A11Y)</li>
+          <li class="skill__item">Atomic Design</li>
+          <li class="skill__item">Storybook</li>
+          <li class="skill__item">Internacionalización (i18n)</li>
+          <li class="skill__item">Git</li>
         </ul>
-        <p>Enjoying <br>the <br><strong>journey</strong></p>
-      </div>
-      <div class="softskills">
-        <h2 class="skills__title"><strong>Soft</strong> skills</h2>
-        <ul class="skills__list">
-          <li class="skills__item">Maintenance management</li>
-          <li class="skills__item">Problem solving</li>
-          <li class="skills__item">Honestly</li>
-          <li class="skills__item">Responsability</li>
-          <li class="skills__item">Creativity</li>
-          <li class="skills__item">Trustworthy</li>
-          <li class="skills__item">Enthusiastic</li>
-          <li class="skills__item">Pragmatic</li>
-          <li class="skills__item">Adaptable</li>
-          <li class="skills__item">and...</li>
-        </ul>
-        <p>Working <br> in the <br> <strong>smart way</strong></p>
       </div>
     </section>
 
@@ -82,7 +75,11 @@
         <ul class="projects__list">
           <li class="projects__item">
             <div class="work">
-              <img src="images/world-countries.jpg" alt="world-countries app" class="image_over">
+              <img
+                src="images/world-countries.jpg"
+                alt="world-countries app"
+                class="image_over"
+              />
               <div class="overlay">
                 <div class="overtext">
                   <h3 class="overtext__title">World Countries</h3>
@@ -92,20 +89,22 @@
                     <li>Stiled Components</li>
                   </ul>
                   <p>
-                    <a  href="https://world-countries-ten.vercel.app/" 
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://world-countries-ten.vercel.app/"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Deploy
                     </a>
-                    </p>
-                    <p>
-                      <a  href="https://github.com/Pipe12/world_countries"
-                          target="_blank"
-                          class="overtext__link"
-                      >
-                        Github
-                      </a>
+                  </p>
+                  <p>
+                    <a
+                      href="https://github.com/Pipe12/world_countries"
+                      target="_blank"
+                      class="overtext__link"
+                    >
+                      Github
+                    </a>
                   </p>
                 </div>
               </div>
@@ -113,7 +112,11 @@
           </li>
           <li class="projects__item">
             <div class="work">
-              <img src="images/pokedex.png" alt="pokedex app" class="image_over">
+              <img
+                src="images/pokedex.png"
+                alt="pokedex app"
+                class="image_over"
+              />
               <div class="overlay">
                 <div class="overtext">
                   <h3 class="overtext__title">Pokedex</h3>
@@ -123,18 +126,20 @@
                     <li>Stiled Components</li>
                   </ul>
                   <p>
-                    <a  href="https://pokedex-ebon-chi.vercel.app/"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://pokedex-ebon-chi.vercel.app/"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Deploy
                     </a>
-                  </p>  
+                  </p>
                   <p>
-                    <a  href="https://github.com/Pipe12/pokedex"
-                        target="_blank"
-                        class="overtext__link"
-                        >
+                    <a
+                      href="https://github.com/Pipe12/pokedex"
+                      target="_blank"
+                      class="overtext__link"
+                    >
                       Github
                     </a>
                   </p>
@@ -144,7 +149,11 @@
           </li>
           <li class="projects__item">
             <div class="work">
-              <img src="images/huddle-secction.png" alt="Huddle section landing page" class="image_over">
+              <img
+                src="images/huddle-secction.png"
+                alt="Huddle section landing page"
+                class="image_over"
+              />
               <div class="overlay">
                 <div class="overtext">
                   <h3 class="overtext__title">Huddle Section</h3>
@@ -153,17 +162,19 @@
                     <li>CSS Grid</li>
                   </ul>
                   <p>
-                    <a  href="https://huddle-landing-page-two-lac.vercel.app/"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://huddle-landing-page-two-lac.vercel.app/"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Deploy
                     </a>
                   </p>
                   <p>
-                    <a  href="https://github.com/Pipe12/huddle-landing-page"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://github.com/Pipe12/huddle-landing-page"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Github
                     </a>
@@ -174,7 +185,11 @@
           </li>
           <li class="projects__item">
             <div class="work">
-              <img src="images/fylo-landing-page.jpeg" alt="Fylo landing page" class="image_over">
+              <img
+                src="images/fylo-landing-page.jpeg"
+                alt="Fylo landing page"
+                class="image_over"
+              />
               <div class="overlay">
                 <div class="overtext">
                   <h3 class="overtext__title">Huddle Section</h3>
@@ -183,17 +198,19 @@
                     <li>SASS</li>
                   </ul>
                   <p>
-                    <a  href="https://pipe12.github.io/fylo_landing_page/"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://pipe12.github.io/fylo_landing_page/"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Deploy
                     </a>
                   </p>
                   <p>
-                    <a  href="https://github.com/Pipe12/fylo_landing_page"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://github.com/Pipe12/fylo_landing_page"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Github
                     </a>
@@ -204,7 +221,11 @@
           </li>
           <li class="projects__item">
             <div class="work">
-              <img src="images/testimonial-slider.png" alt="Huddle section landing page" class="image_over">
+              <img
+                src="images/testimonial-slider.png"
+                alt="Huddle section landing page"
+                class="image_over"
+              />
               <div class="overlay">
                 <div class="overtext">
                   <h3 class="overtext__title">Huddle Section</h3>
@@ -214,18 +235,20 @@
                     <li>JavaScript</li>
                   </ul>
                   <p>
-                    <a  href="https://pipe12.github.io/testimonials_slider/"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://pipe12.github.io/testimonials_slider/"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Deploy
                     </a>
                   </p>
                   <p>
-                    <a  href="https://github.com/Pipe12/testimonials_slider"
-                        target="_blank"
-                        class="overtext__link"
-                      >
+                    <a
+                      href="https://github.com/Pipe12/testimonials_slider"
+                      target="_blank"
+                      class="overtext__link"
+                    >
                       Github
                     </a>
                   </p>
@@ -235,7 +258,11 @@
           </li>
           <li class="projects__item">
             <div class="work">
-              <img src="images/single-price.png" alt="Huddle section landing page" class="image_over">
+              <img
+                src="images/single-price.png"
+                alt="Huddle section landing page"
+                class="image_over"
+              />
               <div class="overlay">
                 <div class="overtext">
                   <h3 class="overtext__title">Huddle Section</h3>
@@ -245,17 +272,19 @@
                     <li>SASS</li>
                   </ul>
                   <p>
-                    <a  href="https://pipe12.github.io/Single_price/"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://pipe12.github.io/Single_price/"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Deploy
                     </a>
                   </p>
                   <p>
-                    <a  href="https://github.com/Pipe12/Single_price"
-                        target="_blank"
-                        class="overtext__link"
+                    <a
+                      href="https://github.com/Pipe12/Single_price"
+                      target="_blank"
+                      class="overtext__link"
                     >
                       Github
                     </a>
@@ -278,14 +307,17 @@
             <span></span>
           </div>
           <h3>Freelance / independent consultant</h3>
-          <h4>Consultant for the biomedical sector, offered the following services:</h4>
+          <h4>
+            Consultant for the biomedical sector, offered the following
+            services:
+          </h4>
           <ul>
             <li>Web development</li>
             <li>Technical support</li>
             <li>Developed and implemented preventive maintenance plan</li>
           </ul>
         </article>
-        <article>    
+        <article>
           <span>w</span>
           <p>December 2011 to July 2017</p>
           <div class="line">
@@ -294,7 +326,9 @@
           <h3>Maintenance coordinator</h3>
           <h4>Mainco Health Care S.A.S.</h4>
           <ul>
-            <li>Developed and succesfully implemented preventive maintenance plan.</li>
+            <li>
+              Developed and succesfully implemented preventive maintenance plan.
+            </li>
             <li>Delegated tasks to the team</li>
             <li>Ensured quality control standards</li>
             <li>Provided technical support for the operators</li>
@@ -309,7 +343,10 @@
           <h3>Co-founder</h3>
           <h4>Ciento 1 Biomedica</h4>
           <ul>
-            <li>Provided technical support to electromedical equipment for hardware and software including customers service support.</li>
+            <li>
+              Provided technical support to electromedical equipment for
+              hardware and software including customers service support.
+            </li>
           </ul>
         </article>
         <article>
@@ -322,10 +359,13 @@
           <h4>Universidad autónoma de occidente</h4>
           <ul>
             <li>
-              It is an exclusive program for the top (0.1%) students of Platzi in web develoment.
+              It is an exclusive program for the top (0.1%) students of Platzi
+              in web develoment.
             </li>
             <li>
-              <a href="https://platzi.com/blog/que-es-platzi-master">Platzi Master link</a>
+              <a href="https://platzi.com/blog/que-es-platzi-master"
+                >Platzi Master link</a
+              >
             </li>
           </ul>
         </article>
@@ -373,15 +413,20 @@
       <p>You have a project and you think I can help contact.</p>
       <div class="formula">
         <div class="uno">
-          <input type="text" name="nombre" placeholder="Tu nombre">
-          <input type="text" name="e-mail" placeholder="Tu E-mail">
-          <textarea name="mensaje" rows="8" cols="80" placeholder="Mensaje..."></textarea>
+          <input type="text" name="nombre" placeholder="Tu nombre" />
+          <input type="text" name="e-mail" placeholder="Tu E-mail" />
+          <textarea
+            name="mensaje"
+            rows="8"
+            cols="80"
+            placeholder="Mensaje..."
+          ></textarea>
           <button type="submit" name="button">enviar</button>
         </div>
       </div>
       <div class="redes">
         <div class="uno">
-          <a target="_blank" href="archivos/cv-andres_burbano-frontend_developer.pdf">
+          <a target="_blank" href="archivos/andres_burbano_cv.pdf">
             <div>
               <div class="icono">
                 <span>
@@ -391,7 +436,10 @@
               <span>Download a curriculum vitae </span>
             </div>
           </a>
-          <a target="_blank" href="https://www.linkedin.com/in/andres-felipe-burbano-santa-9291895b/">
+          <a
+            target="_blank"
+            href="https://www.linkedin.com/in/andres-felipe-burbano-santa-9291895b/"
+          >
             <div>
               <div class="icono">
                 <span>
@@ -426,9 +474,8 @@
     </section>
 
     <footer class="footer">
-      <div class="wrapper">
-        © 2021 <strong>Andrés Felipe Burbano,</strong> Todos los Derechos Reservados
-      </div>
+      © <span id="year">2021</span> <strong>Andrés Felipe Burbano.</strong>
     </footer>
+    <script src="./js/app.js"></script>
   </body>
 </html>

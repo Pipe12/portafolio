@@ -1,8 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700;900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700;900&display=swap");
 
 html {
   font-size: 10px;
   font-weight: 300;
+  scroll-padding-top: 94px;
+  scroll-behavior: smooth;
 }
 
 * {
@@ -10,7 +12,7 @@ html {
 }
 
 body {
-  font-family: 'Nunito Sans', sans-serif;
+  font-family: "Nunito Sans", sans-serif;
   font-size: 16px;
 }
 
@@ -25,7 +27,7 @@ body {
   max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
-  padding: 3em 3em;
+  padding: 3em 1em;
 }
 
 .wrapper_nav {
@@ -35,7 +37,7 @@ body {
   max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
-  padding: 1em 3em;
+  padding: 1em 1em;
 }
 
 .header .wrapper_nav .header__link {
@@ -66,7 +68,7 @@ body {
   gap: 1em;
 }
 
-.main-nav .main-nav__list .main-nav__link{
+.main-nav .main-nav__list .main-nav__link {
   margin: 0;
   padding: 0;
   text-decoration: none;
@@ -80,11 +82,12 @@ body {
   color: #191919;
 }
 
-[type="checkbox"], label {
+[type="checkbox"],
+label {
   display: none;
 }
 
-@media screen and (max-width: 890px) {
+@media (max-width: 890px) {
   nav {
     display: none;
   }
@@ -96,17 +99,19 @@ body {
     height: 40px;
     cursor: pointer;
     position: absolute;
-    right: 3em;
+    right: 1em;
   }
 
   label:after {
-    content:'';
+    content: "";
     display: block;
     width: 30px;
     height: 5px;
     background: white;
     margin: 7px 5px;
-    box-shadow: 0px 10px 0px white, 0px 20px 0px white;
+    box-shadow:
+      0px 10px 0px white,
+      0px 20px 0px white;
   }
 
   [type="checkbox"]:checked ~ nav {
@@ -134,54 +139,32 @@ body {
 }
 
 #skills {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1em;
-  /* padding: 1em 3em; */
-  text-align: center;
+  /* border: 1px solid red; */
+  /* display: grid; */
+  /* justify-content: center; */
+  padding: 3em 1em;
 }
 
-
-#skills .skills__title {
-  font-size: 2.2em;
-  margin-bottom: 2rem;
+.skill__warper {
+  /* border: 1px solid blue; */
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-#skills .skills__list {
-  list-style-type: none;
-  margin: 0;
+.skill__list {
+  /* border: 1px solid tomato; */
+  list-style: none;
   padding: 0;
-  font-size: 1.8rem;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-#skills .skills__list .skills__item {
-  margin-bottom: 12px;
-  display: block;
-}
-
-@media screen and (max-width: 667px) {
-  #skills {
-    grid-template-columns: 1fr;
-  }
-}
-
-#skills p {
-  font-size: 2.2em;
-  line-height: 1.1;
-}
-
-#skills p strong {
-  font-size: 2,2em;
-  color: #63bc50;
-}
-
-@media screen and (max-width: 667px) {
-  #skills p {
-    text-align: center;
-    width: 80%;
-    margin-left: auto;
-    margin-right: auto;
-  }
+.skill__item {
+  border: 1px solid #191919;
+  padding: 4px;
 }
 
 /*inicia los estilos de qoute*/
@@ -213,7 +196,7 @@ body {
 .timeline {
   float: right;
   width: 634px;
-  height: 1090px;
+  height: auto;
   margin-left: 75px;
   position: relative;
   right: 10%;
@@ -251,7 +234,7 @@ body {
   margin-top: 40px;
 }
 
-#experiencia article>span {
+#experiencia article > span {
   width: 34px;
   height: 34px;
   background-color: #63bc50;
@@ -266,13 +249,12 @@ body {
   top: 1px;
 }
 
-#experiencia article>p {
+#experiencia article > p {
   font-weight: 400;
   font-size: 1.2rem;
   line-height: 1;
-  margin: 0 0 0 .5rem;
+  margin: 0 0 0 0.5rem;
   color: #707070;
-
 }
 
 #experiencia .line {
@@ -333,27 +315,6 @@ body {
   font-size: 17px;
 }
 
-#experiencia .bgpipe {
-  background-color: lightsalmon;
-  display: inline-block;
-  position: absolute;
-  left: 73%;
-  top: -10px;
-  z-index: 1;
-}
-
-@media screen and (max-width: 998px) {
-  #experiencia .bgpipe  {
-    left: 65%;
-  }
-}
-
-@media screen and (max-width: 795px) {
-  #experiencia .bgpipe {
-    display: none;
-  }
-}
-
 /* inicia los estilos de portafolio*/
 
 #portafolio {
@@ -379,7 +340,7 @@ body {
 }
 
 .projects__item {
-  border-radius: .5rem;
+  border-radius: 0.5rem;
   height: 240px;
   overflow: hidden;
 }
@@ -403,12 +364,12 @@ body {
   height: 100%;
   width: 100%;
   opacity: 0;
-  transition: .5s;
+  transition: 0.5s;
   background-color: #000000;
 }
 
 .work:hover .overlay {
-  opacity: .95;
+  opacity: 0.95;
 }
 
 .overtext {
@@ -445,15 +406,11 @@ body {
   text-decoration: none;
   color: white;
   background-color: #0275d8;
-  border-radius: .3rem;
-  padding: .5rem;
+  border-radius: 0.3rem;
+  padding: 0.5rem;
 }
 
 @media screen and (max-width: 800px) {
-  .projects__item {
-    height: 350px;
-  }
-
   .projects__list {
     grid-template-columns: 1fr;
   }
@@ -467,36 +424,17 @@ body {
 
 /* inicio estilos contacto */
 
-#contacto .marco {
-  margin-top: 50px;
-  margin-bottom: 50px;
-}
-
 #contacto p {
   text-align: center;
   font-size: 28px;
   margin-top: 30px;
   margin-bottom: 30px;
-  padding: 20px;
 }
 
 @media screen and (max-width: 830px) {
   #contacto p {
     font-size: 24px;
   }
-}
-
-#contacto p  a {
-  color: #ededed;
-  padding: 5px;
-  border-radius: 5px;
-  background-color: #63bc50;
-}
-
-#contacto p a:hover {
-  text-decoration: none;
-  color: #ededed;
-  background-color: #4d873d;
 }
 
 .formula {
@@ -558,7 +496,6 @@ body {
   color: #ededed;
   border-radius: 5px;
   border: none;
-
 }
 
 #contacto button:hover {
